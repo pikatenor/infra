@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: piping
-          image: nwtgck/piping-server:v1.12.9@sha256:530a9ac9bddf024d306377c40c9592465652a5ee0662c903a2fc7f59814d8465
+          image: nwtgck/piping-server:v1.12.9@sha256:085b51fef83461d7e130699bfe97ffff3154b11d9fd80a7e641e389b0a09ddf4
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
