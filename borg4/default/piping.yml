@@ -16,7 +16,7 @@ spec:
     spec:
       nodeName: juno4a
       containers:
-      - image: nwtgck/piping-server:v1.12.9@sha256:1775ab1ce95e1b96ca4f766e00cc2c08a56d37bd9647e029c097dfc10ceb809b
+      - image: nwtgck/piping-server:v1.12.9@sha256:4f96bd100a6ae4bd369f45ac3196acef6412be454511b0eeeb3384d150a6a57b
         imagePullPolicy: Always
         livenessProbe:
           failureThreshold: 3
