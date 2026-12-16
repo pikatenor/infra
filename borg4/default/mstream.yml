@@ -27,7 +27,7 @@ spec:
           value: Asia/Tokyo
         - name: USE_JSON
           value: "true"
-        image: ghcr.io/linuxserver/mstream:6.35.0@sha256:37154f82790ac5c259b20d2b32a2e6c1dcf938a12fa157e31839dda0085f9f88
+        image: ghcr.io/linuxserver/mstream:6.36.1@sha256:fce9763c185b255ca7ff00cf0611ca80b81613219821fa9136e6f041167a705d
         imagePullPolicy: Always
         readinessProbe:
           failureThreshold: 5
