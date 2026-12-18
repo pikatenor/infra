@@ -17,7 +17,7 @@ spec:
       serviceAccountName: traefik-account
       containers:
         - name: traefik
-          image: docker.io/traefik:v2.11@sha256:fb671270f445d42d7b6279521f3667cdb8f80ee6806a645ac4de65d718440759
+          image: docker.io/traefik:v3.8@sha256:1701c98c915dcfb1e7b38d2aac9b0ac9e0383c7f6fbc5a41bea5a8b5bef183ec
           args:
             - --api.insecure
             - --entrypoints.web.Address=:80
